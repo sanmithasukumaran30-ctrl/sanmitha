@@ -23,3 +23,4 @@
 - Machine Learning
 
 📫 Open to Remote Opportunities
+📫 Open to Hybrid
